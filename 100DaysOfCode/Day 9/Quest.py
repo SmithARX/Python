@@ -9,5 +9,4 @@ travel_log = {
     },
     
 }
-
 print(travel_log["Gemany"]["cities_visited"][2]) 

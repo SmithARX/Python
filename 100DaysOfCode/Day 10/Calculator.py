@@ -1,7 +1,3 @@
-print("*" * 20)
-print("CALCULATOR")
-print("*" * 20)
-
 def add(n1, n2):
   return n1 + n2
  
